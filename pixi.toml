@@ -1,0 +1,16 @@
+[project]
+authors = ["me <me@foobar.com>"]
+channels = ["freecad/label/dev", "conda-forge"]
+description = "sheet_stamping does something cool."
+name = "freecad.sheet_stamping"
+platforms = ["osx-arm64", "linux-aarch64", "linux-64", "win-64", "osx-64"]
+version = "0.1.0"
+
+[pypi-dependencies]
+freecad_sheet_stamping = { path = ".", editable = true }
+
+[tasks]
+test = "python tests/tests.py"
+
+[dependencies]
+freecad = ">=1.0.0,<2"
